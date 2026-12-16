@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7edda"><link rel="icon" href="data:,">
+<title>猫咪日和 · 撸小猫</title><link rel="stylesheet" href="./css/pixel-ui.css">
+</head>
+<body>
+<main>
+<header><div class="brand-icon" data-icon="paw"></div><div><small>NEKO BIYORI</small><h1>猫咪日和</h1></div>
+<div class="head-actions"><button id="sound" aria-label="静音" data-icon="sound"></button><button id="photo" data-icon="camera">拍立得</button></div></header>
+<nav id="cats" aria-label="选择猫咪"></nav>
+<section id="stage" aria-label="像素猫咪房间">
+<canvas id="room" aria-label="用手指顺着猫背抚摸"></canvas>
+<div class="room-label"><i></i> 午后小屋</div>
+<div class="room-no">ROOM / 01</div>
+<nav id="views" aria-label="切换视角"></nav>
+<div class="dialogue"><strong id="name"></strong><span id="message" role="status"></span></div>
+<aside id="drawer" hidden><h2>装扮盒<button id="closeDrawer" aria-label="关闭装扮盒">×</button></h2><div id="wardrobe"></div></aside>
+</section>
+<div class="affinity"><span data-icon="heart">亲密度</span><b id="level"></b><div class="meter"><i></i></div><output id="score"></output></div>
+<nav id="tools" aria-label="互动工具"></nav>
+</main>
+<dialog id="poster"><form method="dialog"><h2>猫咪拍立得</h2><button aria-label="关闭拍立得">×</button></form><img alt="像素房间纪念相纸"><a download="猫咪日和.png">保存 PNG</a></dialog>
+<script type="module" src="./js/main.js"></script></body></html>
